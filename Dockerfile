@@ -5,7 +5,7 @@
 
 # Node 24 (the version in .nvmrc), pinned by digest so the image can't change
 # under us. Dependabot proposes updates.
-FROM node:24.22.1-bookworm-slim@sha256:55fb5f5a527ea2c5c4a95f963e48ef90aa38c7b346054fdc8ee9957a2b55d205 AS base
+FROM node:24.22.3-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS base
 WORKDIR /app
 # The image comes with a non-root user, "node". Everything runs as that user.
 RUN chown node:node /app
